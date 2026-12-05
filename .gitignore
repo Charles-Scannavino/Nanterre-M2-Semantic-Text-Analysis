@@ -1,0 +1,72 @@
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python environments and caches
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.conda/
+.pytest_cache/
+.ipynb_checkpoints/
+.cache/
+node_modules/
+
+# Credentials and private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+twitter_keys.yaml
+token_api_tweeter.txt
+credentials.json
+secrets.json
+
+# Editors
+.vscode/
+.idea/
+
+# LaTeX source and compilation files
+*.tex
+*.aux
+*.log
+*.toc
+*.out
+*.idx
+*.ind
+*.ilg
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex
+*.synctex.gz
+
+# Archives and large artifacts
+*.zip
+*.7z
+*.tar
+*.gz
+*.mov
+*.mp4
+*.parquet
+*.pkl
+*.pickle
+*.safetensors
+*.pt
+*.pth
+*.gif
+
+# Local and generated datasets
+PetImages/
+spark-warehouse/
+datalake_data/
+consultation_data/
+checkpoints/
+models/
+schooling_frames*.json
